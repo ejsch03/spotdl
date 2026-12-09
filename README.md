@@ -376,7 +376,7 @@ Everything works the same on Windows. A few things are worth knowing:
 - **"Windows protected your PC".** spotdl and its installer aren't signed, so SmartScreen
   stops a copy that came from the internet (a download, a chat app, an email). Choose **More
   info** → **Run anyway**, or unblock the file once: right-click it → **Properties** → tick
-  **Unblock** → **OK** (or `Unblock-File .\spotdl-0.2.0-x64-setup.exe` in PowerShell). Unblock
+  **Unblock** → **OK** (or `Unblock-File .\spotdl-0.3.0-x64-setup.exe` in PowerShell). Unblock
   a `.zip` before extracting it, or what's in it stays blocked. A copy you built yourself is
   never stopped. Smart App Control, on some Windows 11 PCs, blocks unsigned programs
   outright: there's no way to run them anyway short of turning it off (Windows Security →
